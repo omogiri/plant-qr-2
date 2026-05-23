@@ -1,0 +1,402 @@
+[
+    {
+        "id":1,
+        "nama_lokal": "Bambu hijau hias",
+        "slug": "bambu-hijau-hias",
+        "nama_ilmiah": "Bambusa vulgaris var. striata",
+        "ciri_ciri": "Batang beruas-ruas berwarna hijau cerah atau kuning kehijauan, tumbuh tegak membentuk rumpun, daunnya lanset kecil berwarna hijau.",
+        "manfaat": "Sebagai tanaman hias pekarangan, penahan erosi, dan peneduh alami.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Poales, Famili: Poaceae, Genus: Bambusa",
+        "gambar":"Tumbuhan/Bambu_hijau.jpeg"
+    },
+    {
+        "id":2,
+        "nama_lokal": "Kuping gajah",
+        "slug": "kuping-gajah",
+        "nama_ilmiah": "Anthurium crystallinum",
+        "ciri_ciri": "Daun berbentuk jantung besar menyerupai telinga gajah, berwarna hijau tua dengan urat daun berwarna putih perak yang sangat jelas.",
+        "manfaat": "Tanaman hias indoor/outdoor, penyegar udara alami ruangan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Anthurium",
+        "gambar":"Tumbuhan/kuping_gajah.jpg"
+    },
+    {
+        "id":3,
+        "nama_lokal": "Daun bahagia",
+        "slug": "daun-bahagia",
+        "nama_ilmiah": "Dieffenbachia seguine",
+        "ciri_ciri": "Daun lebar berbentuk oval dengan corak bercak hijau tua, hijau muda, dan putih. Getah batangnya beracun dan dapat menyebabkan gatal atau bengkak.",
+        "manfaat": "Tanaman hias dekoratif ruangan, efektif menyerap polutan udara udara.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Dieffenbachia",
+        "gambar":"Tumbuhan/daun_bahagia.jpeg"
+    },
+    {
+        "id":4,
+        "nama_lokal": "Sri rezeki",
+        "slug": "sri-rezeki",
+        "nama_ilmiah": "Aglaonema commutatum",
+        "ciri_ciri": "Daun berbentuk lonjong berujung runcing dengan corak warna yang sangat bervariasi (kombinasi hijau, perak, pink, atau merah), batang basah short-stemmed.",
+        "manfaat": "Tanaman hias keberuntungan (mitos), pembersih udara dalam ruangan dari racun benzena dan formaldehida.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Aglaonema",
+        "gambar":"Tumbuhan/sri_rezeki.jpeg"
+    },
+    {
+        "id":5,
+        "nama_lokal": "Lidah mertua",
+        "slug": "lidah-mertua",
+        "nama_ilmiah": "Sansevieria trifasciata",
+        "ciri_ciri": "Daun tebal, berdaging (sukulen), tumbuh tegak ke atas, berbentuk seperti pedang dengan tepi berwarna kuning atau corak loreng hijau.",
+        "manfaat": "Pembersih polusi udara ekstrem, menghasilkan oksigen tinggi di malam hari, serat daunnya dapat digunakan untuk tekstil.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Asparagaceae, Genus: Sansevieria",
+        "gambar":"Tumbuhan/lidah_mertua.jpg"
+    },
+    {
+        "id":6,
+        "nama_lokal": "Adam hawa",
+        "slug": "adam-hawa",
+        "nama_ilmiah": "Tradescantia spathacea",
+        "ciri_ciri": "Daun berbentuk tombak/lanset, permukaan atas berwarna hijau tua sedangkan permukaan bawahnya berwarna ungu gelap keunguan.",
+        "manfaat": "Tanaman hias penutup tanah, secara tradisional digunakan untuk mengobati batuk berdarah, diare, dan disentri.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Commelinales, Famili: Commelinaceae, Genus: Tradescantia",
+        "gambar":"Tumbuhan/adam_hawa.jpg"
+    },
+    {
+        "id":7,
+        "nama_lokal": "Tanaman dolar",
+        "slug": "tanaman-dolar",
+        "nama_ilmiah": "Zamioculcas zamiifolia",
+        "ciri_ciri": "Daun tumbuh sejajar berpasangan di sepanjang tangkai, tebal, mengkilap seperti dilapisi lilin, berwarna hijau tua pekat, memiliki rimpang di bawah tanah.",
+        "manfaat": "Tanaman hias interior yang tahan banting (low maintenance), penjernih udara.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Zamioculcas",
+        "gambar":"Tumbuhan/tanaman_dolar.jpg"
+    },
+    {
+        "id":8,
+        "nama_lokal": "Pedilantus (kriwil)",
+        "slug": "pedilantus-kriwil",
+        "nama_ilmiah": "Euphorbia tithymaloides",
+        "ciri_ciri": "Batang tumbuh berzigzag, berair (sukulen), daunnya agak keriting atau bergelombang (kriwil) dengan corak varigata hijau-putih atau merah muda.",
+        "manfaat": "Tanaman hias pembatas jalur taman, obat luar tradisional untuk bengkak, luka, atau gigitan serangga.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Malpighiales, Famili: Euphorbiaceae, Genus: Euphorbia",
+        "gambar":"Tumbuhan/pedilanthus_curly_atau_patah_tulang_krilwil.jpg"
+    },
+    {
+        "id":9,
+        "nama_lokal": "Evorbia",
+        "slug": "evorbia",
+        "nama_ilmiah": "Euphorbia milii",
+        "ciri_ciri": "Batang dipenuhi duri tajam dan panjang, bergetah putih pekat, bunga berukuran kecil dengan seludang bunga (bractea) berwarna cerah seperti merah, pink, atau kuning.",
+        "manfaat": "Tanaman hias luar ruangan (tahan panas), tanaman pagar pengaman.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Malpighiales, Famili: Euphorbiaceae, Genus: Euphorbia",
+        "gambar":"Tumbuhan/evorbia.jpg"
+    },
+    {
+        "id":10,
+        "nama_lokal": "Song of india",
+        "slug": "song-of-india",
+        "nama_ilmiah": "Dracaena reflexa",
+        "ciri_ciri": "Daun berbentuk lanset sempit yang tumbuh melingkar rapat pada batang, tepi daun berwarna kuning terang sementara bagian tengahnya hijau.",
+        "manfaat": "Aksen warna pada taman, tanaman hias indoor penyerap senyawa VOC (Volatile Organic Compounds).",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Asparagaceae, Genus: Dracaena",
+        "gambar":"Tumbuhan/song_of_india.jpg"
+    },
+    {
+        "id":11,
+        "nama_lokal": "Begonia polkadot silver",
+        "slug": "begonia-polkadot-silver",
+        "nama_ilmiah": "Begonia maculata",
+        "ciri_ciri": "Daun berbentuk asimetris (seperti sayap malaikat), permukaan atas hijau olive dipenuhi bintik-bintik putih-perak (polkadot), permukaan bawah merah marun.",
+        "manfaat": "Tanaman hias koleksi eksotis indoor maupun rumah kaca.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Cucurbitales, Famili: Begoniaceae, Genus: Begonia",
+        "gambar":"Tumbuhan/begonia_polkadot_silver.jpg"
+    },
+    {
+        "id":12,
+        "nama_lokal": "Gelombang cinta",
+        "slug": "gelombang-cinta",
+        "nama_ilmiah": "Anthurium plowmanii",
+        "ciri_ciri": "Daun tebal kaku, berbentuk memanjang dengan tepi daun yang bergelombang atau berkerut sangat kontras.",
+        "manfaat": "Tanaman hias lanskap mewah, penghias sudut ruangan luas.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Anthurium",
+        "gambar":"Tumbuhan/gelombang_cinta.jpg"
+    },
+    {
+        "id":13,
+        "slug": "paku-sarang-burung",
+        "nama_lokal": "Paku sarang burung",
+        "nama_ilmiah": "Asplenium nidus",
+        "ciri_ciri": "Tumbuh epifit, daun tunggal berbentuk pita lebar berujung runcing, tersusun melingkar membentuk struktur mirip sarang burung di tengahnya.",
+        "manfaat": "Tanaman hias gantung atau tempel pohon, penambah estetika taman tropis.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Pteridophyta, Kelas: Polypodiopsida, Ordo: Polypodiales, Famili: Aspleniaceae, Genus: Asplenium",
+        "gambar":"Tumbuhan/paku_sarang_burung.jpg"
+    },
+    {
+        "id":14,
+        "slug": "kamboja-jepang",
+        "nama_lokal": "Kamboja jepang",
+        "nama_ilmiah": "Adenium obesum",
+        "ciri_ciri": "Bonggol batang bagian bawah membesar menyerupai bentuk bonsai alami, batang lunak berair, bunga berbentuk terompet dengan kombinasi warna cerah.",
+        "manfaat": "Tanaman hias pot, bonsai outdoor yang tahan kekeringan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Gentianales, Famili: Apocynaceae, Genus: Adenium",
+        "gambar":"Tumbuhan/kamboja_jepang.jpg"
+    },
+    {
+        "id":15,
+        "slug": "pucuk-merah",
+        "nama_lokal": "Pucuk merah",
+        "nama_ilmiah": "Syzygium myrtifolium",
+        "ciri_ciri": "Daun muda yang tumbuh di ujung percabangan selalu berwarna merah cerah, lambat laun berubah menjadi hijau seiring bertambahnya usia daun.",
+        "manfaat": "Tanaman pagar hidup, tanaman pangkas bentuk (topiari), pencegah abrasi lahan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Myrtales, Famili: Myrtaceae, Genus: Syzygium",
+        "gambar":"Tumbuhan/tanaman_pucuk_merah.jpg"
+    },
+    {
+        "id":16,
+        "slug": "asoka",
+        "nama_lokal": "Asoka",
+        "nama_ilmiah": "Ixora coccinea",
+        "ciri_ciri": "Bunga berukuran kecil berbentuk jarum/bintang yang berkumpul membentuk dompolan besar bulat berwarna merah, jingga, atau kuning.",
+        "manfaat": "Tanaman hias taman kota, nektar bunganya menarik kupu-kupu, digunakan dalam pengobatan tradisional untuk diare.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Gentianales, Famili: Rubiaceae, Genus: Ixora",
+        "gambar":"Tumbuhan/ashoka.jpg"
+    },
+    {
+        "id":17,
+        "slug": "cemara-kipas",
+        "nama_lokal": "Cemara kipas",
+        "nama_ilmiah": "Thuja occidentalis",
+        "ciri_ciri": "Daun berbentuk sisik kecil yang tersusun mendatar rata menyerupai kipas bertingkat, memiliki aroma khas pinus yang segar.",
+        "manfaat": "Tanaman hias pembatas, tanaman pelindung angin, minyak esensialnya digunakan untuk wewangian.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Pinopsida, Ordo: Pinales, Famili: Cupressaceae, Genus: Thuja",
+        "gambar":"Tumbuhan/tanaman_hias_cemara_kipas.jpg"
+    },
+    {
+        "id":18,
+        "slug": "palm-kuning",
+        "nama_lokal": "Palm kuning",
+        "nama_ilmiah": "Dypsis lutescens",
+        "ciri_ciri": "Tumbuh berumpun, pelepah dan tangkai daun berwarna kuning cerah dominan, daun menyirip panjang lemas.",
+        "manfaat": "Tanaman hias indoor/outdoor populer, penyuplai kelembapan udara alami dalam ruangan ber-AC.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Arecales, Famili: Arecaceae, Genus: Dypsis",
+        "gambar":"Tumbuhan/palm_kuning.jpg"
+    },
+    {
+        "id":19,
+        "slug": "crinum",
+        "nama_lokal": "Crinum",
+        "nama_ilmiah": "Crinum asiaticum",
+        "ciri_ciri": "Memiliki umbi besar di dasar tanah, daun panjang tebal berbentuk sabuk, bunga besar berwarna putih bersih dengan benang sari ungu panjang menjuntai.",
+        "manfaat": "Tanaman hias tepi kolam atau taman, daunnya hangat dipakai obat kompres memar atau rematik.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Amaryllidaceae, Genus: Crinum",
+        "gambar":"Tumbuhan/crinum.jpg"
+    },
+    {
+        "id":20,
+        "slug": "melati",
+        "nama_lokal": "Melati",
+        "nama_ilmiah": "Jasminum sambac",
+        "ciri_ciri": "Perdu merambat, bunga berukuran kecil berwarna putih mahkota bertumpuk, aroma wanginya sangat kuat dan khas terutama di sore/malam hari.",
+        "manfaat": "Bahan campuran teh melati, ronce bunga dekorasi pernikahan tradisional, industri kosmetik/parfum.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Lamiales, Famili: Oleaceae, Genus: Jasminum",
+        "gambar":"Tumbuhan/melati.jpg"
+    },
+    {
+        "id":21,
+        "slug": "kenanga",
+        "nama_lokal": "Kenanga",
+        "nama_ilmiah": "Cananga odorata",
+        "ciri_ciri": "Pohon berkayu besar, bunga berwarna hijau saat muda lalu berubah kuning layu saat matang dengan kelopak panjang yang menggantung, harum kuat.",
+        "manfaat": "Penghasil minyak atsiri kenanga (ylang-ylang oil) untuk relaksasi, bunga tabur upacara adat.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Magnoliales, Famili: Annonaceae, Genus: Cananga",
+        "gambar":"Tumbuhan/bunga_kenanga.jpg"
+    },
+    {
+        "id":22,
+        "slug": "sedap-malam",
+        "nama_lokal": "Sedap malam",
+        "nama_ilmiah": "Aganisia amica (atau Polianthes tuberosa)",
+        "ciri_ciri": "Tumbuh dari umbi, bunga berwarna putih bersih tersusun berderet pada tangkai bunga yang panjang, mengeluarkan bau wangi pekat pada malam hari.",
+        "manfaat": "Bunga potong hiasan acara, bahan baku industri parfum, pewangi ruangan alami.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Asparagaceae, Genus: Polianthes",
+        "gambar":"Tumbuhan/sedap_malam.jpg"
+    },
+    {
+        "id":23,
+        "slug": "nanas-kerang",
+        "nama_lokal": "Nanas kerang",
+        "nama_ilmiah": "Tradescantia spathacea (Synonym)",
+        "ciri_ciri": "Kembaran dekat tanaman Adam Hawa dengan bentuk daun berjejal membentuk roset melingkar, bawah ungu atas hijau, bunga terlindung kelopak mirip kerang.",
+        "manfaat": "Tanaman pembatas taman, obat tradisional pereda batuk, disentri, dan mimisan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Commelinales, Famili: Commelinaceae, Genus: Tradescantia",
+        "gambar":"Tumbuhan/nanas_kerang.jpg"
+    },
+    {
+        "id":24,
+        "slug": "lidah-buaya",
+        "nama_lokal": "Lidah buaya",
+        "nama_ilmiah": "Aloe vera",
+        "ciri_ciri": "Daun tebal berdaging panjang meruncing, tepi bergerigi tajam lunak, bagian dalam berisi gel bening berlendir kaya nutrisi.",
+        "manfaat": "Penyubur rambut, penyembuh luka bakar, bahan pangan (minuman lidah buaya), perawatan kulit (skincare).",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Asphodelaceae, Genus: Aloe",
+        "gambar":"Tumbuhan/lidah_buaya.jpg"
+    },
+    {
+        "id":25,
+        "slug": "belimbing-wuluh",
+        "nama_lokal": "Belimbing wuluh",
+        "nama_ilmiah": "Averrhoa bilimbi",
+        "ciri_ciri": "Pohon kecil, buah bergelantungan di batang/cabang tua, berbentuk lonjong bulat berwarna hijau dengan rasa yang sangat asam.",
+        "manfaat": "Bumbu dapur penyegar masakan (sayur asam), pembersih noda karat, obat herbal batuk dan sariawan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Oxalidales, Famili: Oxalidaceae, Genus: Averrhoa",
+        "gambar":"Tumbuhan/belimbing_wuluh.jpg"
+    },
+    {
+        "id":26,
+        "slug": "bonsai",
+        "nama_lokal": "Bonsai",
+        "nama_ilmiah": "Ficus microcarpa (Umum digunakan sebagai bonsai)",
+        "ciri_ciri": "Tanaman kayu umum yang dikerdilkan secara artifisial melalui pemangkasan akar dan cabang, tumbuh di pot dangkal mengikuti estetika khusus.",
+        "manfaat": "Karya seni hidup bernilai ekonomis tinggi, dekorasi taman minimalis estetis.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Rosales, Famili: Moraceae, Genus: Ficus",
+        "gambar":"Tumbuhan/bonsai.jpeg"
+    },
+    {
+        "id":27,
+        "slug": "pohon-alpukat",
+        "nama_lokal": "Pohon alpukat",
+        "nama_ilmiah": "Persea americana",
+        "ciri_ciri": "Pohon berkayu rindang, daun oval kaku, menghasilkan buah berbentuk bola lampu dengan kulit hijau tua, daging buah bertekstur mentega dan berbiji besar.",
+        "manfaat": "Konsumsi buah segar kaya lemak sehat, bahan baku masker kecantikan alami.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Laurales, Famili: Lauraceae, Genus: Persea",
+        "gambar":"Tumbuhan/bibit_pohon_alpukat.jpg"
+    },
+    {
+        "id":28,
+        "sluhg": "pohon-pakis",
+        "nama_lokal": "Pohon pakis",
+        "nama_ilmiah": "Cyathea contaminans (Pakis haji / Pakis pohon)",
+        "ciri_ciri": "Memiliki batang tegak menyerupai pohon berkayu kasar, daun besar menyirip ganda yang tumbuh mengumpul di ujung atas batang utama.",
+        "manfaat": "Tanaman hias taman tropis, batang hitamnya sering diekstrak sebagai media tanam anggrek (papan pakis).",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Pteridophyta, Kelas: Polypodiopsida, Ordo: Cyatheales, Famili: Cyatheaceae, Genus: Cyathea",
+        "gambar":"Tumbuhan/pohon_pakis.jpg"
+    },
+    {
+        "id":29,
+        "slug": "andong",
+        "nama_lokal": "Andong",
+        "nama_ilmiah": "Cordyline fruticosa",
+        "ciri_ciri": "Batang tegak jarang bercabang, daun lanset panjang halus bercorak merah marun pekat atau kombinasi pink-hijau.",
+        "manfaat": "Tanaman hias pembatas tanah, pelindung makam (tradisi), daunnya dipakai membungkus makanan tradisional.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Asparagales, Famili: Asparagaceae, Genus: Cordyline",
+        "gambar":"Tumbuhan/tanaman_andong.jpg"
+    },
+    {
+        "id":30,
+        "slug": "bambu-jepang",
+        "nama_lokal": "Bambu jepang",
+        "nama_ilmiah": "Pseudosasa amabilis",
+        "ciri_ciri": "Batang cenderung lebih ramping dan kurus dibanding bambu biasa, tumbuh tegak rapat, daun lanset panjang tipis berwarna hijau mengkilap.",
+        "manfaat": "Tanaman hias pembatas dinding pagar, dekorasi taman bergaya oriental/zen.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Poales, Famili: Poaceae, Genus: Pseudosasa",
+        "gambar":"Tumbuhan/bambu_jepang.jpg"
+    },
+    {
+        "id":31,
+        "slug": "aralia",
+        "nama_lokal": "Aralia",
+        "nama_ilmiah": "Polyscias guilfoylei",
+        "ciri_ciri": "Perdu tegak berkayu ringan, daun majemuk dengan tepi bergerigi tidak teratur, sering kali memiliki margin putih atau kuning (varigata).",
+        "manfaat": "Tanaman pagar rumah, hiasan pekarangan penambah variasi tekstur.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Apiales, Famili: Araliaceae, Genus: Polyscias",
+        "gambar":"Tumbuhan/aralia.jpg"
+    },
+    {
+        "id":32,
+        "slug": "puringkoi",
+        "nama_lokal": "Puringkoi",
+        "nama_ilmiah": "Codiaeum variegatum",
+        "ciri_ciri": "Daun sangat bervariasi bentuknya (pita, oval, gelombang), warna bercak daun sangat meriah (campuran kuning, merah, hijau, oranye) karena kandungan kromoplas tinggi.",
+        "manfaat": "Tanaman hias outdoor penyerap unsur timbal (Pb) di jalan raya.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Malpighiales, Famili: Euphorbiaceae, Genus: Codiaeum",
+        "gambar":"Tumbuhan/puringkoi.jpg"
+    },
+    {
+        "id":33,
+        "slug": "lengkuas",
+        "nama_lokal": "Lengkuas",
+        "nama_ilmiah": "Alpinia galanga",
+        "ciri_ciri": "Tumbuhan semak berumbi semu (rimpang) besar keras di bawah tanah, batang tegak dari pelepah daun, daun panjang lanset tajam berkelopak.",
+        "manfaat": "Rempah utama bumbu dapur masakan, obat herbal anti-jamur kulit dan penghangat tubuh.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Zingiberales, Famili: Zingiberaceae, Genus: Alpinia",
+        "gambar":"Tumbuhan/lengkuas.jpg"
+    },
+    {
+        "id":34,
+        "slug": "brokoli-kuning",
+        "nama_lokal": "Brokoli kuning",
+        "nama_ilmiah": "Euodia Ridleyi (Melicope denhamii)",
+        "ciri_ciri": "Tumbuh pendek perdu kompak, daun berkerut keriting rapat mirip sayur brokoli berwarna kuning cerah kehijauan terang.",
+        "manfaat": "Tanaman hias border penutup tanah rendah (groundcover), pembentuk pola warna taman.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Sapindales, Famili: Rutaceae, Genus: Melicope",
+        "gambar":"Tumbuhan/brokoli_kuning.jpeg"
+    },
+    {
+        "id":35,
+        "slug": "bunga-sepatu",
+        "nama_lokal": "Bunga sepatu",
+        "nama_ilmiah": "Hibiscus rosa-sinensis",
+        "ciri_ciri": "Bunga besar berbentuk corong dengan 5 helai mahkota, benang sari dan putik tumbuh menyatu memanjang menjulur keluar bunga.",
+        "manfaat": "Tanaman hias pagar, bahan pewarna makanan alami, teh herbal pembilas racun tubuh.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Malvales, Famili: Malvaceae, Genus: Hibiscus",
+        "gambar":"Tumbuhan/bunga_sepatu.jpg"
+    },
+    {
+        "id":36,
+        "slug": "zebra-plant",
+        "nama_lokal": "Zebra plant",
+        "nama_ilmiah": "Aphelandra squarrosa",
+        "ciri_ciri": "Daun hijau tua besar mengkilap dengan garis-garis urat daun putih tebal melintang menyerupai pola kulit zebra, bunga berwarna kuning menyala.",
+        "manfaat": "Tanaman hias pot meja eksklusif dalam ruangan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Lamiales, Famili: Acanthaceae, Genus: Aphelandra",
+        "gambar":"Tumbuhan/zebra_plant.jpg"
+    },
+    {
+        "id":37,
+        "slug": "benjamina-beringin",
+        "nama_lokal": "Benjamina beringin",
+        "nama_ilmiah": "Ficus benjamina",
+        "ciri_ciri": "Pohon besar berkayu keras, percabangan rindang merunduk anggun, daun kecil oval mengkilap, sering menumbuhkan akar gantung dari batangnya.",
+        "manfaat": "Pohon peneduh jalan, penahan mata air tanah, penyaring udara perkotaan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Rosales, Famili: Moraceae, Genus: Ficus",
+        "gambar":"Tumbuhan/benjamina_beringin.jpeg"
+    },
+    {
+        "id":38,
+        "slug": "mahkota-duri",
+        "nama_lokal": "Mahkota duri",
+        "nama_ilmiah": "Euphorbia milii (Varietas lain)",
+        "ciri_ciri": "Sama dengan Evorbia, batang berkayu sukulen penuh duri tajam rapat, dinamakan demikian karena kemiripan visual dengan mahkota duri Alkitab.",
+        "manfaat": "Tanaman hias eksterior pot pembawa aksen berani.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Magnoliopsida, Ordo: Malpighiales, Famili: Euphorbiaceae, Genus: Euphorbia",
+        "gambar":"Tumbuhan/mahkota_duri.jpg"
+    },
+    {
+        "id":39,
+        "slug": "monstera",
+        "nama_lokal": "Monstera",
+        "nama_ilmiah": "Monstera deliciosa",
+        "ciri_ciri": "Daun besar berbentuk hati yang mengalami robekan alami (fenestrasi) teratur seiring kedewasaan tanaman, tumbuh merambat dengan akar udara.",
+        "manfaat": "Tanaman dekorasi interior estetik (tren modern), penyejuk kelembapan ruangan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Monstera",
+        "gambar":"Tumbuhan/monstera.jpg"
+    },
+    {
+        "id":40,
+        "slug": "kemoyang",
+        "nama_lokal": "Kemoyang",
+        "nama_ilmiah": "Homalomena sagittifolia",
+        "ciri_ciri": "Daun berbentuk mata anak panah tebal berdaging tipis, mengeluarkan aroma wangi herbal yang khas jika daunnya diremas.",
+        "manfaat": "Tanaman obat herbal tradisional untuk masuk angin, sakit perut, dan tonik pasca melahirkan.",
+        "klasifikasi_singkat": "Kingdom: Plantae, Divisi: Tracheophyta, Kelas: Liliopsida, Ordo: Alismatales, Famili: Araceae, Genus: Homalomena",
+        "gambar":"Tumbuhan/kemoyang.jpg"
+    }
+]

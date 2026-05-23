@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>
+    Informasi Tanaman
+  </title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- JUDUL -->
+    <div class="title-box">
+
+      <h1 id="nama_lokal">
+        Nama Tanaman
+      </h1>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="row g-4">
+
+      <!-- GAMBAR -->
+      <div class="col-lg-6">
+
+        <div class="card">
+
+          <img
+            id="gambar"
+            src=""
+            alt="gambar tanaman">
+
+        </div>
+
+      </div>
+
+      <!-- INFORMASI -->
+      <div class="col-lg-6">
+
+        <div class="card p-4 h-100">
+
+          <!-- NAMA ILMIAH -->
+          <div class="mb-4">
+
+            <h4 class="info-label">
+              NAMA ILMIAH
+            </h4>
+
+            <p id="nama_ilmiah">
+              -
+            </p>
+
+          </div>
+
+          <!-- ACCORDION -->
+          <div
+            class="accordion"
+            id="accordionInfo">
+
+            <!-- CIRI-CIRI -->
+            <div class="accordion-item">
+
+              <h2 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseCiri">
+
+                  CIRI-CIRI
+
+                </button>
+
+              </h2>
+
+              <div
+                id="collapseCiri"
+                class="accordion-collapse collapse">
+
+                <div
+                  class="accordion-body"
+                  id="ciri_ciri">
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- MANFAAT -->
+            <div class="accordion-item">
+
+              <h2 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseManfaat">
+
+                  MANFAAT
+
+                </button>
+
+              </h2>
+
+              <div
+                id="collapseManfaat"
+                class="accordion-collapse collapse">
+
+                <div
+                  class="accordion-body"
+                  id="manfaat">
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- KLASIFIKASI -->
+            <div class="accordion-item">
+
+              <h2 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseKlasifikasi">
+
+                  KLASIFIKASI
+
+                </button>
+
+              </h2>
+
+              <div
+                id="collapseKlasifikasi"
+                class="accordion-collapse collapse">
+
+                <div
+                  class="accordion-body"
+                  id="klasifikasi_singkat">
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
